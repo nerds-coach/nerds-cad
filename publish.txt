@@ -1,0 +1,9 @@
+total 430728
+-rw-r--r-- 1 runner runner       413 Dec 17 13:55 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 193632638 Dec 17 13:55 cadcraft-0.22.1-macos-universal.dmg
+-rw-r--r-- 1 runner runner  96734822 Dec 17 13:55 cadcraft-0.22.1-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner  75751424 Dec 17 13:55 cadcraft-0.22.1-windows-x64.msi
+-rw-r--r-- 1 runner runner  74936724 Dec 17 13:55 cadcraft-cli-0.22.1-macos-universal.zip
+39826 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-cad/releases/tag/untagged-99535450ab844abe9277
+https://github.com/nerds-coach/nerds-cad/releases/tag/v0.22.1
